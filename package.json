@@ -1,0 +1,14 @@
+{
+  "name": "claude-code-win-notify",
+  "private": true,
+  "description": "Windows Toast notifications for Claude Code - task completion & permission alerts",
+  "version": "1.0.0",
+  "dependencies": {
+    "node-notifier": "^10.0.1"
+  },
+  "engines": {
+    "node": ">=14"
+  },
+  "keywords": ["claude-code", "windows", "notifications", "toast", "hooks"],
+  "license": "MIT"
+}

@@ -1,0 +1,26 @@
+{
+  "TaskCompleted": [
+    {
+      "hooks": [
+        {
+          "type": "command",
+          "command": "node \"C:/Users/lei/.claude/hooks/notify-task.js\"",
+          "timeout": 3,
+          "async": true
+        }
+      ]
+    }
+  ],
+  "PermissionRequest": [
+    {
+      "hooks": [
+        {
+          "type": "command",
+          "command": "node \"C:/Users/lei/.claude/hooks/notify-permission.js\"",
+          "timeout": 3,
+          "async": true
+        }
+      ]
+    }
+  ]
+}
